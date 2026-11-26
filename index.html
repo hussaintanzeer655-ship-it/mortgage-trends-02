@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header"><h1>Mortgage Calculator</h1></header>
+  <main class="container">
+    <section class="card">
+      <h2>Compute monthly payments</h2>
+      <div class="form-row"><label>Home price</label><input id="price" type="number" value="350000"/></div>
+      <div class="form-row"><label>Down payment</label><input id="down" type="number" value="70000"/></div>
+      <div class="form-row"><label>APR</label><input id="apr" type="number" step="0.01" value="6.25"/></div>
+      <div class="form-row"><label>Term (years)</label><input id="term" type="number" value="30"/></div>
+      <button id="calc">Calculate</button>
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
